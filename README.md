@@ -1,1 +1,1 @@
-# panda_launcher
+# Panda Launcher by PANDAXMC
